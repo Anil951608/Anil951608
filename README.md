@@ -14,39 +14,33 @@ I'm an aspiring Java Full Stack Developer passionate about building reliable, sc
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+## 🚀 Tech Stack
 
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js" />
+</p>
 
-\
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
+</p>
 
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-**Backend Development**
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
+### Tools & IDEs
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,maven,eclipse,idea" />
+</p>
 
-
-
-\
-
-
-**Frontend Development**
-
-
-\
-
-
-**Database**
-
-\
-
-
-**Tools & Technologies**
-
-
-
-\
-
-
----
 
 ## 🚀 Featured Projects
 
@@ -72,15 +66,15 @@ A Java-based application that manages user registration, authentication, journey
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Anil951608&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Anil951608\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anil951608&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Anil951608\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Anil951608&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Anil951608\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anil951608&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Anil951608\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Anil951608&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Anil951608\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img width="60%" src="[https://streak-stats.demolab.com?user=Anil951608&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Anil951608\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Anil951608](https://github.com/Anil951608)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/anilama/](https://www.linkedin.com/in/anilama/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/Anil951608](https://github.com/Anil951608)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/anilama/](https://www.linkedin.com/in/anilama/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
 
 ---
 
