@@ -41,27 +41,6 @@ I'm an aspiring Java Full Stack Developer passionate about building reliable, sc
   <img src="https://skillicons.dev/icons?i=git,github,maven,eclipse,idea" />
 </p>
 
-
-## 🚀 Featured Projects
-
-### 1. VaultEdge – Enterprise Banking System
-
-An enterprise-oriented banking application focused on banking operations, secure transactions, and backend application development.
-
-**Technologies:** Java, Spring Boot, and related backend technologies.
-
-### 2. Integrated Healthcare & Insurance Management Platform
-
-An integrated platform designed to manage healthcare services and insurance-related operations with secure authentication and efficient data management.
-
-**Technologies:** Java 17, Spring Boot, Spring Security, Spring Data JPA, Hibernate, Spring Cloud, MySQL, H2, JWT.
-
-### 3. Travel Booking Management System
-
-A Java-based application that manages user registration, authentication, journey bookings, cancellations, rescheduling, route information, and fare calculations.
-
-**Technologies:** Java, Hibernate, MySQL.
-
 ---
 
 ## 📊 GitHub Statistics
