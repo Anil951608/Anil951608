@@ -2,7 +2,7 @@
 
 ### Java Backend Developer | Spring Boot | Microservices | REST APIs| MySQL
 
-I'm an aspiring Java Full Stack Developer passionate about building reliable, scalable applications and solving real-world problems through programming.
+I'm an aspiring Java Developer passionate about building reliable applications and solving real-world problems through programming.
 
 - 💻 Focused on Java Backend and Full Stack Development.
 - 🌱 Continuously learning and improving my skills in Java and Spring Boot.
